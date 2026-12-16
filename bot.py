@@ -8,7 +8,7 @@ from aiogram.filters import CommandStart
 from aiogram.types import BufferedInputFile
 
 # BotFather'dan olingan tokenni shu yerga qo'ying
-TOKEN = "9256166798:AAEiwJl1u_nHF3GF4-OOPzmn0S0rRbMvlco"
+TOKEN = 9256166798:AAEiwJl1u_nHF3GF4-OOPzmn0S0rRbMvlco
 
 dp = Dispatcher()
 
